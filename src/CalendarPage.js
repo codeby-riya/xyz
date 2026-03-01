@@ -36,10 +36,6 @@ const QUOTES = [
   'You got this! 🐾',
 ];
 
-function getRandomQuote() {
-  return QUOTES[Math.floor(Math.random() * QUOTES.length)];
-}
-
 const CalendarPage = ({ startMonth, startYear, monthsCount }) => {
   const months = getMonths(`${startYear}-${String(startMonth).padStart(2, '0')}-01`, monthsCount);
   const [checked, setChecked] = useState({});
