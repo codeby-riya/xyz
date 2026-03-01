@@ -19,7 +19,6 @@ const TOPICS = [
   'Graph',
   'Dynamic Programming',
   'Tries',
-  'string hard',
 ];
 
 const STORAGE_KEY = 'striver-sheet-topics';
